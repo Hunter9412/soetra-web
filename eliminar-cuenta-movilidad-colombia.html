@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Solicita la eliminación de tu cuenta y datos personales de Movilidad Colombia.">
+  <title>Eliminación de cuenta | Movilidad Colombia</title>
+  <link rel="icon" href="favicon.png" type="image/png">
+  <style>
+    :root{--navy:#07182e;--blue:#1565d8;--ink:#10243e;--muted:#60738b;--line:#dfe7ef;--paper:#f5f8fb;--red:#c62828}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:"Segoe UI",Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;padding:34px 14px}
+    .container{width:min(760px,100%);margin:auto;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 20px 55px #07182e14}
+    .header{padding:30px 28px;text-align:center;color:#fff;background:linear-gradient(135deg,#07182e,#1053a5)}
+    .header h1{font-size:clamp(1.45rem,4vw,2rem);line-height:1.2;margin-bottom:8px}
+    .header p{color:#c5d7e9}
+    .content{padding:clamp(20px,5vw,34px)}
+    .info,.warning{padding:16px 18px;border-radius:10px;margin-bottom:24px;font-size:.94rem}
+    .info{background:#eef6ff;border:1px solid #cfe2fa;border-left:4px solid var(--blue)}
+    .warning{background:#fff8e8;border:1px solid #f0d38b;color:#604b1d}
+    form{display:grid;gap:17px}
+    .form-group{display:grid;gap:6px}
+    label{font-weight:700;font-size:.92rem}
+    input,select,textarea{width:100%;padding:12px 13px;border:1px solid #cbd5e1;border-radius:8px;font:inherit;color:var(--ink);background:#fff}
+    input:focus,select:focus,textarea:focus{outline:3px solid #1565d826;border-color:var(--blue)}
+    .check{display:flex;align-items:flex-start;gap:10px;font-size:.88rem;color:#475569}
+    .check input{width:auto;margin-top:5px}
+    button{border:0;border-radius:9px;background:var(--red);color:#fff;padding:14px 18px;font-size:1rem;font-weight:750;cursor:pointer}
+    button:hover{background:#a91f1f}
+    .details{margin-top:30px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:.91rem}
+    .details h2{font-size:1.1rem;color:var(--ink);margin-bottom:10px}
+    .details p{margin:9px 0}
+    a{color:var(--blue);font-weight:650}
+    .footer{text-align:center;color:#718096;font-size:.82rem;margin:20px auto 0}
+    .back{display:inline-block;margin-top:18px;text-decoration:none}
+    @media(max-width:520px){body{padding:0}.container{border:0;border-radius:0;min-height:100vh}.header{padding:27px 20px}.content{padding:22px 18px}}
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Solicitud de eliminación de cuenta y datos</h1>
+      <p>Movilidad Colombia · SOETRA</p>
+    </header>
+    <div class="content">
+      <div class="info">
+        <p><strong>Aplicación:</strong> Movilidad Colombia</p>
+        <p><strong>Responsable:</strong> SOFTWARE ESPECIALIZADO EN TRANSPORTE S.A.S. de C.V. (SOETRA)</p>
+        <p style="margin-top:8px">Este formulario permite solicitar la eliminación de la cuenta de Movilidad Colombia y de los datos personales asociados que se encuentren bajo control de SOETRA. La solicitud es gratuita y estará sujeta a verificación de identidad.</p>
+      </div>
+
+      <form action="https://formsubmit.co/soetrasa@outlook.com" method="POST">
+        <input type="hidden" name="_subject" value="Solicitud de eliminación de cuenta - Movilidad Colombia">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="Aplicacion" value="Movilidad Colombia">
+
+        <div class="form-group">
+          <label for="email">Correo electrónico asociado a tu cuenta *</label>
+          <input type="email" id="email" name="Correo_de_la_cuenta" placeholder="nombre@correo.com" autocomplete="email" required>
+        </div>
+        <div class="form-group">
+          <label for="uid">Identificador de usuario (si lo conoces)</label>
+          <input type="text" id="uid" name="Identificador_de_usuario" placeholder="ID de usuario (opcional)">
+        </div>
+        <div class="form-group">
+          <label for="request">Tipo de solicitud *</label>
+          <select id="request" name="Tipo_de_solicitud" required>
+            <option value="Eliminar mi cuenta y los datos asociados">Eliminar mi cuenta y los datos personales asociados</option>
+            <option value="Eliminar datos específicos">Solicitar eliminación de datos específicos sin eliminar la cuenta</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="details">Información adicional (opcional)</label>
+          <textarea id="details" name="Informacion_adicional" rows="4" placeholder="Describe cualquier detalle que ayude a localizar tu cuenta. No incluyas contraseñas."></textarea>
+        </div>
+        <label class="check">
+          <input type="checkbox" name="Confirmacion_del_titular" value="Confirmo que soy titular de la cuenta o estoy autorizado para realizar esta solicitud" required>
+          <span>Confirmo que soy titular de la cuenta o estoy autorizado para realizar esta solicitud y deseo que SOETRA tramite la eliminación indicada.</span>
+        </label>
+        <button type="submit">Enviar solicitud de eliminación</button>
+      </form>
+
+      <section class="details">
+        <h2>¿Qué ocurre después de enviar la solicitud?</h2>
+        <p><strong>1. Confirmación y verificación:</strong> SOETRA recibirá la solicitud en el correo de privacidad y podrá pedir información razonable para comprobar que quien la presenta está autorizado. Nunca envíes tu contraseña.</p>
+        <p><strong>2. Eliminación:</strong> una vez verificada y cuando legalmente proceda, se eliminará la cuenta y los datos personales asociados bajo control de SOETRA. La desinstalación de la aplicación no elimina por sí sola los datos almacenados en servidores.</p>
+        <p><strong>3. Conservación limitada:</strong> cierta información podrá conservarse durante el tiempo estrictamente necesario cuando exista una obligación legal, una controversia, una necesidad de seguridad o una excepción prevista por la normativa aplicable. En esos casos, se limitará su uso a dicha finalidad.</p>
+        <p><strong>4. Plazos:</strong> las solicitudes se atenderán conforme a los plazos previstos por la legislación aplicable. Para Colombia, las consultas y reclamos se tramitarán de acuerdo con la Ley 1581 de 2012 y sus normas reglamentarias.</p>
+        <p><strong>Contacto:</strong> <a href="mailto:SoetraSa@outlook.com">SoetraSa@outlook.com</a></p>
+        <p><a href="privacy/movilidad-colombia.html">Consultar Aviso de Privacidad de Movilidad Colombia</a></p>
+        <a class="back" href="index.html#movilidad-colombia">← Volver a la página principal de SOETRA</a>
+      </section>
+    </div>
+  </main>
+  <div class="footer">© 2026 SOFTWARE ESPECIALIZADO EN TRANSPORTE S.A.S. de C.V. — SOETRA</div>
+</body>
+</html>
